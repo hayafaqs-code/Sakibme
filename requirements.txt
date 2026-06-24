@@ -1,0 +1,6 @@
+# SMS Bomber Bot - Requirements
+# Development by Sakib
+# For authorized penetration testing only
+
+python-telegram-bot>=20.0
+aiohttp>=3.8.0
